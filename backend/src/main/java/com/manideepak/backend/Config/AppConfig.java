@@ -30,9 +30,7 @@ public class AppConfig {
 
     @Bean
     public MongoTemplate mongoTemplate() {
-        return new MongoTemplate(MongoClients.create(
-                "mongodb+srv://raghavendramani89_db_user:raghavendramani89_db_user@cluster0.0kqepg9.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"),
-                "Vector_DataBase_Practice");
+        return new MongoTemplate(MongoClients.create();
     }
 
     @Bean
